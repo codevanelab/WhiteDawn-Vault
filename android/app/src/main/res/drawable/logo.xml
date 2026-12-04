@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Логотип WhiteDawn Vault — тот же замок, что в Styles.xaml Windows-версии -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="100dp" android:height="100dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <path android:pathData="M30,46 L30,32 A20,20 0 0 1 70,32 L70,46"
+        android:strokeColor="#EDEEF4" android:strokeWidth="10" android:strokeLineCap="round" android:fillColor="#00000000" />
+    <path android:pathData="M22,42 L78,42 A8,8 0 0 1 86,50 L86,86 A8,8 0 0 1 78,94 L22,94 A8,8 0 0 1 14,86 L14,50 A8,8 0 0 1 22,42Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="50" android:startY="42" android:endX="50" android:endY="94"
+                android:startColor="#FFA357" android:endColor="#D9601F" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#141621" android:pathData="M50,57 A7.5,7.5 0 1 1 49.99,57Z M46,64 L54,64 56,81 44,81Z" />
+</vector>
