@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WhiteDawn Vault</string>
+    <color name="icon_bg">#151824</color>
+    <style name="Theme.WhiteDawn" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0F1117</item>
+        <item name="android:statusBarColor">#FF0F1117</item>
+        <item name="android:navigationBarColor">#FF0F1117</item>
+    </style>
+</resources>
