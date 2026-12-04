@@ -1,0 +1,1075 @@
+# WhiteDawn Vault — словарь интерфейса RU → EN. Формат: русский<TAB>английский; \n — перевод строки.
+\n\nЕсли Android больше не спрашивает — разрешите камеру в настройках приложения.	\n\nIf Android no longer asks, allow the camera in the app settings.
+\n\nЕсли экспорт был без пароля — удалите файл экспорта: в нём все ключи 2FA открытым текстом.	\n\nIf the export had no password, delete the export file: it holds all 2FA keys in plain text.
+\n\nКоды прочитаны с картинки — сверьте их с оригиналом (нажмите «глаз»): распознавание может спутать похожие символы, например 0 и O.	\n\nThe codes were read from an image — compare them with the original (press the «eye»): recognition can confuse similar characters, e.g. 0 and O.
+\n\nНадёжно и запоминается: 4–5 случайных слов через пробел (например, «облако ручка трамвай синий лимон») 	\n\nStrong and memorable: 4–5 random words separated by spaces (e.g. «cloud pen tram blue lemon») 
+\n\nНовую флешку выберите в «Синхронизация» → «Другое устройство».	\n\nChoose a new USB drive in «Sync» → «Other device».
+\n\nОткройте «Срок истекает», чтобы продлить.	\n\nOpen «Expiring soon» to extend.
+\n\nПохоже, в эту папку нельзя записывать (Program Files или защищённая флешка). Перенесите WhiteDawnSafe.exe в обычную папку.	\n\nLooks like this folder is not writable (Program Files or a protected USB drive). Move WhiteDawnSafe.exe to a regular folder.
+\n\nПроверьте пароль. Старые хранилища JKS не читаются — только PKCS#12 (.p12, .pfx, современные .jks). Данные можно ввести вручную.	\n\nCheck the password. Old JKS keystores can't be read — only PKCS#12 (.p12, .pfx, modern .jks). You can enter the data manually.
+\n\nСменить сейчас?	\n\nChange it now?
+\n\nУдалите его, когда он станет не нужен.	\n\nDelete it when you no longer need it.
+\n\nУдалённое лежит в корзине 	\n\nDeleted items stay in the recycle bin for 
+\n\nФайл сохранён в записи.	\n\nThe file is saved in the entry.
+\n\nФайл экспорта открытый — в нём все ключи 2FA без пароля. Переместить его в Корзину?\nПотом очистите Корзину.	\n\nThe export file is unencrypted — it holds all 2FA keys without a password. Move it to the Recycle Bin?\nEmpty the Recycle Bin afterwards.
+\n\nШифрование AES-256, ключ из мастер-пароля через PBKDF2-SHA256, 	\n\nAES-256 encryption, key derived from the master password with PBKDF2-SHA256, 
+\n\nЭто полноценный сейф с тем же мастер-паролем — просто запустите его. Храните копию отдельно: на флешке или в облаке.	\n\nThis is a complete vault with the same master password — just run it. Keep the copy separately: on a USB drive or in the cloud.
+\n\n✓ Данные сейфа целы: подлинность проверена при входе (HMAC-SHA256).	\n\n✓ Vault data is intact: authenticity was verified at sign-in (HMAC-SHA256).
+\nДействует: 	\nValid: 
+\nЗаписей в нём: 	\nEntries in it: 
+\nИздатель: 	\nIssuer: 
+\nНа устройстве: 	\nOn the device: 
+\nНа флешке (	\nOn the USB drive (
+\nОтпечаток: 	\nFingerprint: 
+\nУже были в сейфе: 	\nAlready in the vault: 
+\n• открытый — 	\n• public — 
+      файлы: 	      files: 
+   ·   изменено 	   ·   changed 
+   ·   напомнить за 	   ·   remind 
+   ·   обновится через 	   ·   refreshes in 
+   →  в «	   →  into «
+   →  новая запись «	   →  new entry «
+  ·  ещё 	  ·  in 
+  ·  изменено 	  ·  changed 
+  ·  позже удалено	  ·  deleted later
+  ·  удалится навсегда через 	  ·  will be deleted forever in 
+ (если пароля нет — оставьте пустым):	 (if there's no password, leave empty):
+ (повреждён 	 (damaged 
+ (пусто — пропустить):	 (empty — skip):
+ (скрыто)	 (hidden)
+ (создан)	 (created)
+ · до 	 · until 
+ · программа отличается	 · program differs
+ · программа совпадает	 · program matches
+ Б	 B
+ во временную папку…	 to a temporary folder…
+ г 	 y 
+ дн	 d
+ дн 	 d 
+ дн назад	 d ago
+ дней (Настройки → Корзина). При синхронизации удалится и на флешке.	 days (Settings → Recycle bin). On sync it will be deleted on the USB drive too.
+ дней — вернуть: «Настройки» → «Корзина».	 days — to restore: «Settings» → «Recycle bin».
+ дней.	 days.
+ дней. «Вернуть» — и при следующей синхронизации 	 days. «Restore» — and on the next sync 
+ дней. Вернуть — кнопкой справа; 	 days. Restore with the button on the right; 
+ дней: «Настройки» → «Корзина».	 days: «Settings» → «Recycle bin».
+ дней: Настройки → Корзина.	 days: Settings → Recycle bin.
+ до 	 until 
+ др. записях	 other entries
+ ещё нет сейфа.\n\nСоздать файл 	 has no vault yet.\n\nCreate the file 
+ значений	 values
+ и 	 and 
+ из 	 of 
+ итераций.	 iterations.
+ КБ	 KB
+ ключ. Заменить ключами из файлов?	 key. Replace with the keys from the files?
+ МБ	 MB
+ мин	 min
+ мин 	 min 
+ мин — синхронизируйте это устройство вручную	 min — sync this device manually
+ на «	 on «
+ назад	 ago
+ не нашлось резервных кодов: нужно хотя бы 4 кода (например «1234 5678» или «a1b2c-3d4e5»).	 no backup codes were found: at least 4 codes are needed (e.g. «1234 5678» or «a1b2c-3d4e5»).
+ нет сейфа WhiteDawn.	 contains no WhiteDawn vault.
+ объектов	 items
+ повреждён — его нельзя прочитать (похоже, флешку вынули, пока шла запись).\n\n	 is damaged — it can't be read (looks like the USB drive was removed while writing).\n\n
+ Подходящих по названию нет — выберите сами.	 None match by name — choose yourself.
+ позже, чем сейчас показывают часы этого телефона.\n\n	 later than this phone's clock shows now.\n\n
+ позже, чем сейчас показывают часы этого устройства.\n\n	 later than this device's clock shows now.\n\n
+ с	 s
+ с)	 s)
+ Следующая попытка через 	 Next attempt in 
+ файлов, 	 files, 
+ цифр, 	 digits, 
+ ч	 h
+ ч 	 h 
+ ч назад	 h ago
+ шт · 	 pcs · 
+ шт.	 pcs
+ шт. — они вписаны в «Резервные коды 2FA».	 pcs — they were added to «2FA backup codes».
+ шт.) не вписаны. Очистите поле, чтобы заменить.	 pcs) were not added. Clear the field to replace them.
+ шт.).	 pcs).
+ шт.)?	 pcs)?
+ — другой сейф (свой мастер-пароль), не тронут. Синхронизировать: «Настройки» → «Выбрать файл вручную».	 — a different vault (its own master password), left untouched. To sync: «Settings» → «Choose a file manually».
+ — не подключено	 — not connected
+ — НЕ синхронизировано: 	 — NOT synced: 
+ — обновлено: 	 — updated: 
+ — сверьте с тем, что ждёт сайт.	 — compare with what the website expects.
+ — сейфа нет	 — no vault
+ — скопировано	 — copied
+ — токен	 — token
+ — уже было актуально, не менялось	 — already up to date, unchanged
+%.1f МБ	%.1f MB
+(другой WhiteDawnSafe.exe). Если копии нет — не удаляйте этот файл: данные ещё можно попытаться спасти.	(another WhiteDawnSafe.exe). If there's no backup, don't delete this file: the data may still be recoverable.
+(корень)	(root)
+(подписка, временный пароль) — просто укажите новую дату.	(subscription, temporary password) — just set the new date.
+) нет сейфа WhiteDawn. Выберите WhiteDawn Vault.exe с вашими данными.	) there is no WhiteDawn vault. Choose WhiteDawn Vault.exe with your data.
+)…\nБольшой сейф пишется на флешку не сразу. Не вынимайте её.	)…\nA large vault takes a while to write to a USB drive. Don't remove it.
++ Добавить поле	+ Add field
++1 год	+1 year
++1 месяц	+1 month
++2 года	+2 years
++3 месяца	+3 months
++6 месяцев	+6 months
+, выбрано 	, selected 
+, очистится через 	, will be cleared in 
+.\n\nWindows-версия найдёт его сама, когда вставите флешку в ПК.	.\n\nThe Windows version will find it automatically when you plug the USB drive into the PC.
+.\n\nЕсли экспорт был без пароля — удалите файл экспорта: в нём все ключи 2FA открытым текстом.	.\n\nIf the export had no password, delete the export file: it holds all 2FA keys in plain text.
+.\n\nНе забудьте «Сохранить». Перенести все коды разом — «Настройки» → «Перенести коды 2FA из Aegis».	.\n\nDon't forget to «Save». To transfer all codes at once — «Settings» → «Import 2FA codes from Aegis».
+.\n\nСейф станет огромным и медленным. Точно разбирать всё?	.\n\nThe vault will become huge and slow. Really process everything?
+.\nСтарый сейф можно удалить, когда убедитесь, что всё на месте.	.\nYou can delete the old vault once you've made sure everything is in place.
+.  Сейф станет большим — каждое сохранение будет дольше.	.  The vault will get large — each save will take longer.
+.  Файлы: 	.  Files: 
+. Нажмите на запись, чтобы открыть её.	. Click an entry to open it.
+. Поля заполнены — проверьте и сохраните.	. The fields are filled in — check and save.
+. Скопируйте его на флешку или другой компьютер, и он откроется с вашими данными. Устанавливать ничего не нужно.	. Copy it to a USB drive or another computer, and it will open with your data. Nothing to install.
+2FA (коды подтверждения) 	2FA (verification codes) 
+2FA — секретный ключ	2FA — secret key
+2FA-коды	2FA codes
+7-Zip не смог распаковать архив: 	7-Zip could not unpack the archive: 
+: больше 50 МБ — слишком большой для сейфа.	: larger than 50 MB — too big for the vault.
+: загружен новый сертификат, действует до 	: a new certificate was loaded, valid until 
+? В нём будут ваши записи в зашифрованном виде — 	? It will contain your entries in encrypted form — 
+? В нём будут ваши записи в зашифрованном виде — открыть его можно только мастер-паролем. Windows-версия найдёт его сама.	? It will contain your entries in encrypted form — it can only be opened with the master password. The Windows version will find it automatically.
+Android-ключ (.jks / keystore)	Android key (.jks / keystore)
+API-ключ / токен	API key / token
+Ctrl + колесо мыши — масштаб	Ctrl + mouse wheel — zoom
+Gmail, Proton, Tuta, Outlook и другие	Gmail, Proton, Tuta, Outlook and others
+ID / Client ID / логин	ID / Client ID / login
+ID ключа	Key ID
+JSON оборван	JSON is cut off
+JWT-токен	JWT token
+OCR не ответил	OCR did not respond
+PDF-документ	PDF document
+PGP-ключ 	PGP key 
+PGP-ключ (закрытый)	PGP key (private)
+PGP-ключ (открытый)	PGP key (public)
+PGP/GPG-ключ	PGP/GPG key
+QR или файл	QR or file
+QR-код 2FA распознан	2FA QR code recognized
+QR-код или файл с ключом 2FA	QR code or file with a 2FA key
+QR-код или файл с ключом|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.webp;*.txt;*.json;*.csv;*.html;*.htm;*.xml;*.md|Все файлы|*.*	QR code or key file|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.webp;*.txt;*.json;*.csv;*.html;*.htm;*.xml;*.md|All files|*.*
+QR-код на картинке не найден.	No QR code found in the image.
+QR-код на картинке не найден. Возьмите скриншот покрупнее, чтобы код был целиком.	No QR code found in the image. Take a larger screenshot so the whole code is visible.
+QR-код не найден. Попробуйте скриншот покрупнее, чтобы код был целиком.	QR code not found. Try a larger screenshot so the whole code is visible.
+QR-код прочитан и скопирован:\n\n	QR code read and copied:\n\n
+QR-код со скриншота в буфере (Win+Shift+S)	QR code from a screenshot in the clipboard (Win+Shift+S)
+QR-код → 	QR code → 
+QR-кода нет — сохраню картинку в «Медиафайлы»	No QR code — I'll save the image to «Media files»
+QR-коде	the QR code
+Secret (если есть)	Secret (if any)
+SSH-ключ	SSH key
+SSH-ключ 	SSH key 
+SSH-ключ (закрытый)	SSH key (private)
+SSH-ключ (открытый, 	SSH key (public, 
+SSH-ключ PuTTY 	PuTTY SSH key 
+SSH-ключ PuTTY (.ppk)	PuTTY SSH key (.ppk)
+Steam Guard не поддерживается	Steam Guard is not supported
+Telegram-бот	Telegram bot
+TLS/SSL сертификат	TLS/SSL certificate
+WhiteDawn Vault для Android 1.0	WhiteDawn Vault for Android 1.0
+WhiteDawn Vault живёт прямо внутри этого файла — 	WhiteDawn Vault lives right inside this file — 
+WhiteDawn Vault — первый запуск	WhiteDawn Vault — first launch
+WhiteDawnSafe-копия-	WhiteDawnSafe-backup-
+WhiteDawnSafe-чистый.exe	WhiteDawnSafe-clean.exe
+Wi-Fi сеть и пароль	Wi-Fi network and password
+» добавлен	» added
+» не поддерживается	» is not supported
+» не читается.	» can't be read.
+» не читается: 	» can't be read: 
+» недоступно. Подключите флешку или выберите устройство заново.	» is unavailable. Connect the USB drive or choose the device again.
+» нет сейфа WhiteDawn (WhiteDawn.wdsync или WhiteDawnSafe.exe). Создайте его на ПК кнопкой ⟳ «Синхронизировать с флешкой».	» there is no WhiteDawn vault (WhiteDawn.wdsync or WhiteDawnSafe.exe). Create it on the PC with the ⟳ «Sync with USB drive» button.
+» нет целого сейфа (испорчен или это другой файл).	» has no intact vault (damaged or a different file).
+» скопирован	» copied
+» файл 	» the file 
+» — не копия сейфа телефона. Мастер-пароль того сейфа:	» is not a copy of the phone's vault. Master password of that vault:
+» — это программы или скрипты. Из сейфа они не запускаются: в импортированном архиве мог оказаться вирус.\n\nЕсли файл нужен — нажмите «Сохранить», проверьте его антивирусом и только потом открывайте.	» are programs or scripts. They are not launched from the vault: an imported archive may contain a virus.\n\nIf you need the file, press «Save», scan it with an antivirus and only then open it.
+» — это ярлык, а не сейф. Выберите сам файл WhiteDawn Vault.exe.	» is a shortcut, not a vault. Choose the WhiteDawn Vault.exe file itself.
+». Записей в нём: 	». Entries in it: 
+». Файл добавлен в запись.	». The file has been added to the entry.
+»?\n\nЗапись полежит в корзине 	»?\n\nThe entry will stay in the recycle bin for 
+Автоблокировка без действий	Auto-lock when idle
+Автоблокировка в фоне	Auto-lock in background
+Адрес почты	Email address
+Аккаунт	Account
+Аккаунты	Accounts
+аккаунты: 	accounts: 
+Алгоритм	Algorithm
+Архив	Archive
+Архив для импорта	Archive to import
+Архивы (*.7z;*.zip;*.rar)|*.7z;*.zip;*.rar	Archives (*.7z;*.zip;*.rar)|*.7z;*.zip;*.rar
+Аудио	Audio
+без изменений	unchanged
+без названия	untitled
+Без похожих символов: I l 1 O 0	No look-alike characters: I l 1 O 0
+Безопасность	Security
+больше 50 МБ — пропущен	larger than 50 MB — skipped
+больше 5000	more than 5000
+Большой сейф пишется не сразу — не вынимайте флешку	A large vault takes a while to write — don't remove the USB drive
+буфер обмена	clipboard
+Буфер обмена пуст. Сделайте скриншот QR-кода (Win+Shift+S) или скопируйте файлы и нажмите Ctrl+V.	The clipboard is empty. Take a screenshot of the QR code (Win+Shift+S) or copy files and press Ctrl+V.
+Буфер пуст. Скопируйте коды со страницы (выделить → Ctrl+C) или сделайте скриншот: Win+Shift+S — и нажмите ещё раз.	The clipboard is empty. Copy the codes from the page (select → Ctrl+C) or take a screenshot: Win+Shift+S — and press again.
+буфере	the clipboard
+В 	In 
+В буфере нет картинки. Сделайте скриншот QR-кода: Win+Shift+S, выделите код — и нажмите эту кнопку.	There is no image in the clipboard. Take a screenshot of the QR code: Win+Shift+S, select the code — and press this button.
+В буфере нет ничего, что можно сохранить.	There's nothing in the clipboard that can be saved.
+В журнале устройство называется «	In the log this device is called «
+В записи уже есть 	The entry already has a 
+В записи уже есть резервные коды — найденные в файле (	The entry already has backup codes — the ones found in the file (
+В записи уже есть резервные коды. Заменить их кодами из файла (	The entry already has backup codes. Replace them with the codes from the file (
+В записи уже есть резервные коды. Заменить их найденными (	The entry already has backup codes. Replace them with the found ones (
+В записи уже есть резервные коды. Очистите поле, чтобы заменить их найденными (	The entry already has backup codes. Clear the field to replace them with the found ones (
+В избранное	Add to favorites
+В Корзину	To Recycle Bin
+В пароле слишком мало разных символов.	The password has too few distinct characters.
+В сейфах есть правки на 	The vaults have edits 
+В файле 	The file 
+В файле Aegis нет записей.	The Aegis file has no entries.
+В файле «	In file «
+В файле нет ни QR-кода, ни ключа 2FA (ссылки otpauth:// или ключа из букв A–Z и цифр 2–7), ни резервных кодов.	The file contains no QR code, no 2FA key (an otpauth:// link or a key of letters A–Z and digits 2–7), and no backup codes.
+В файле нет ни ключа 2FA (ссылки otpauth:// или ключа из букв A–Z и цифр 2–7), ни резервных кодов.	The file contains neither a 2FA key (an otpauth:// link or a key of letters A–Z and digits 2–7) nor backup codes.
+в файле нет сертификата	there is no certificate in the file
+в файле нет целого сейфа	the file has no intact vault
+В экспорте Aegis нет записей.	The Aegis export has no entries.
+В экспорте Aegis нет поддерживаемых кодов (только коды по времени — TOTP).	The Aegis export has no supported codes (only time-based codes — TOTP).
+В этом файле нет сейфа WhiteDawn.	This file contains no WhiteDawn vault.
+Ваш мастер-пароль слабый — если файл сейфа украдут, его подберут.\n\n	Your master password is weak — if the vault file is stolen, it will be cracked.\n\n
+Введите дату в виде дд.мм.гггг чч:мм.	Enter the date as dd.mm.yyyy hh:mm.
+Введите мастер-пароль	Enter the master password
+Введите название сервиса.	Enter the service name.
+Введите название — по нему вы будете находить запись.	Enter a name — you will find the entry by it.
+Введите ПИН	Enter PIN
+Введите ПИН, чтобы синхронизировать.	Enter the PIN to sync.
+Введите секретное слово, заданное при настройке ПИНа.	Enter the secret word you set when configuring the PIN.
+Введите секретное слово, заданное при настройке ПИНа:	Enter the secret word you set when configuring the PIN:
+Вернуть	Restore
+Видео	Video
+Включить	Turn on
+Включить ПИН	Turn on PIN
+Включён Caps Lock	Caps Lock is on
+Владелец	Owner
+Владелец (CN)	Owner (CN)
+Владелец (ФИО, ИИН / БИН)	Owner (full name, IIN / BIN)
+Внимание	Warning
+Внутри сейфа такой файл не показать. Нажмите «Открыть в Windows»: он откроется своей программой, а временная копия удалится при закрытии сейфа.	This file can't be shown inside the vault. Press «Open in Windows»: it will open in its own program, and the temporary copy will be deleted when the vault is closed.
+Внутри файла	Inside the file
+Войти	Sign in
+Вписано резервных кодов: 	Backup codes added: 
+Временный	Temporary
+Временный — до даты и времени	Temporary — until a date and time
+Все	All
+Все записи	All entries
+Все подключённые флешки и папки, выбранные раньше. В конце — где обновлено, а где нет. 	All connected USB drives and previously chosen folders. At the end — where it was updated and where not. 
+все текстовые файлы	all text files
+Все файлы ключей|*.*|Ключи и сертификаты с расширением|*.pem;*.pub;*.key;*.crt;*.cer;*.asc;*.txt	All key files|*.*|Keys and certificates with an extension|*.pem;*.pub;*.key;*.crt;*.cer;*.asc;*.txt
+Всего входов: 	Total sign-ins: 
+ВСЕГО: 	TOTAL: 
+Вставить из буфера	Paste from clipboard
+Вставить из буфера (Ctrl+V)	Paste from clipboard (Ctrl+V)
+Вставьте ключ, который сайт показывает при включении 2FA (обычно под QR-кодом).	Paste the key the website shows when you enable 2FA (usually under the QR code).
+Вставьте флешку в ПК и нажмите «Синхронизировать всё» — ПК предложит записать файл заново.	Plug the USB drive into the PC and press «Sync everything» — the PC will offer to write the file again.
+Всё в порядке: слабых, повторяющихся и старых паролей нет	All good: no weak, reused or old passwords
+Всё равно синхронизировать	Sync anyway
+Вход	Sign-in
+Вход под принуждением	Duress sign-in
+Вход № 	Sign-in No. 
+Входов: 	Sign-ins: 
+Входы и попытки	Sign-ins and attempts
+Вчера	Yesterday
+Вы вошли без ПИНа. Чтобы задать новый ПИН, сначала уберите старый (это удалит метку и подставной ПИН).	You signed in without a PIN. To set a new PIN, first remove the old one (this removes the mark and the decoy PIN).
+Выберите другое имя или место — это сам сейф.	Choose another name or location — this is the vault itself.
+Выберите запись	Select an entry
+Выберите файл другого сейфа.	Choose the file of the other vault.
+Выбирайте саму флешку (USB-накопитель). В эмуляторе флешки нет — подойдёт папка, например Documents.	Choose the USB drive itself (USB storage). The emulator has no USB drive — a folder such as Documents will do.
+Выбрать всё	Select all
+Выбрать устройство	Choose device
+Выбрать устройство и синхронизировать	Choose a device and sync
+Выбрать файл вручную	Choose a file manually
+Выбрать файл вручную (другой ПК, папка)…	Choose a file manually (another PC, folder)…
+Выбрать файл вручную…	Choose a file manually…
+Выбрать…	Choose…
+Выход	Exit
+Где используется (eGov, банк, налоговая)	Where it's used (eGov, bank, tax office)
+Где используется / ссылка	Where it's used / link
+Где купить / скачать	Where to buy / download
+Где хранится сейф	Where the vault is stored
+Генератор паролей	Password generator
+Готово	Done
+Готово.\n\nНа телефоне: 	Done.\n\nOn the phone: 
+Готово. В этой копии нет ваших данных — при запуске она предложит создать новый сейф.	Done. This copy has none of your data — on launch it will offer to create a new vault.
+Да	Yes
+Да, разбирать	Yes, process
+Да, я обновил	Yes, I updated
+Данные	Data
+Данные сейфа внутри этого файла повреждены или изменены.\n\nФайл не тронут. Откройте резервную копию сейфа 	The vault data inside this file is damaged or has been changed.\n\nThe file is untouched. Open a vault backup 
+Данные сейфа не найдены или повреждены.	Vault data not found or damaged.
+Данные сейфа обрезаны или повреждены.	The vault data is truncated or damaged.
+Данные сейфа обрезаны.	The vault data is truncated.
+Данные сейфа повреждены.	The vault data is damaged.
+Данные целы (их защищает мастер-пароль), но файл менялся без вас. Проверьте компьютер антивирусом 	The data is intact (protected by the master password), but the file was changed without you. Scan the computer with an antivirus 
+Данные целы (их защищает мастер-пароль). Задайте ПИН заново: Настройки → «Настроить ПИН и метку».	The data is intact (protected by the master password). Set the PIN again: Settings → «Set up PIN and mark».
+Дата «до» должна быть позже даты «с».	The «to» date must be later than the «from» date.
+Даты срока действия введите в виде дд.мм.гггг чч:мм.	Enter the validity dates as dd.mm.yyyy hh:mm.
+дд.мм.гггг чч:мм	dd.mm.yyyy hh:mm
+Действует до 	Valid until 
+Действует с 	Valid from 
+Длина	Length
+Длина шифротекста не совпала: 	Ciphertext length mismatch: 
+Для .7z и .rar нужен установленный 7-Zip (7-zip.org). Либо распакуйте архив сами и перетащите папку в сейф.	.7z and .rar require 7-Zip to be installed (7-zip.org). Or unpack the archive yourself and drag the folder into the vault.
+дн	days
+до	to
+Добавить	Add
+Добавить запись	Add entry
+Добавить первую запись	Add the first entry
+Добавить поле	Add field
+Добавить почтовый сервис	Add a mail service
+Добавить файл	Add file
+Добавить файлы в сейф	Add files to the vault
+Добавлено	Added
+добавлено	added
+Добавлено записей: 	Entries added: 
+Добавьте почту, аккаунт, ключ или заметку — всё зашифруется внутри этого файла.	Add an email, account, key or note — everything is encrypted inside this file.
+Добро пожаловать	Welcome
+Документ	Document
+Документы	Documents
+Домен / где используется	Domain / where it's used
+доп. полей: 	extra fields: 
+доп. поля	extra fields
+Дополнительные поля	Additional fields
+Другое	Other
+Другое устройство	Other device
+Другой WhiteDawnSafe.exe или старый файл vault.wds. Мастер-пароль останется тем же.	Another WhiteDawnSafe.exe or an old vault.wds file. The master password stays the same.
+Другой сейф	Another vault
+другой сейф (свой мастер-пароль) — синхронизируйте вручную: «Выбрать файл вручную»	a different vault (its own master password) — sync manually: «Choose a file manually»
+Другой сейф — флешка, другой ПК, папка	Another vault — USB drive, another PC, folder
+Другой узор	Another pattern
+Его спросят при нажатии «Забыл ПИН». Без него войти в обход ПИНа нельзя. Запомните отдельно.	It is asked when you press «Forgot PIN». Without it you can't get past the PIN. Remember it separately.
+Его спросят, если нажать «Забыл ПИН». Без него войти в обход ПИНа нельзя. Запомните его отдельно.	It is asked when you press «Forgot PIN». Without it you can't get past the PIN. Remember it separately.
+Если ничего не обновляли — закройте сейф, проверьте компьютер антивирусом и откройте резервную копию.	If you didn't update anything, close the vault, scan the computer with an antivirus and open a backup.
+Если ПИН требуют силой — введите этот ПИН. Откроется пустой подставной сейф с парой неважных записей, а настоящие данные останутся скрыты. Снаружи его не отличить от обычного входа.	If someone forces you to give your PIN, enter this one. An empty decoy vault with a couple of unimportant entries will open, and your real data stays hidden. From outside it looks exactly like a normal sign-in.
+Если ПИН требуют силой — введите этот ПИН. Откроется пустой подставной сейф, а настоящие данные останутся скрыты. Снаружи его не отличить от обычного входа.	If someone forces you to give your PIN, enter this one. An empty decoy vault will open, and your real data stays hidden. From outside it looks exactly like a normal sign-in.
+есть	exists
+Ещё вариант	Another one
+Журнал входов	Sign-in log
+Журнал входов (	Sign-in log (
+Журнал изменений	Change log
+Журнал изменений (	Change log (
+за новую. Проверьте дату и время (лучше — «автоматически»).\n\nВсё удалённое в любом случае попадёт в корзину на 	for a new one. Check the date and time (preferably «automatic»).\n\nIn any case, everything deleted goes to the recycle bin for 
+Заблокировать	Lock
+Заблокировать (Ctrl+L)	Lock (Ctrl+L)
+Забыл ПИН	Forgot PIN
+Заглавные A–Z	Uppercase A–Z
+Заголовок сейфа повреждён.	The vault header is damaged.
+Заголовок старого сейфа повреждён.	The old vault header is damaged.
+Заголовок экспорта Aegis повреждён.	The Aegis export header is damaged.
+Загружена пара ключей	Key pair loaded
+Загружена пара ключей:\n• закрытый — 	A key pair was loaded:\n• private — 
+Загрузить QR или файл	Load QR or file
+Загрузить QR-код или файл с ключом 2FA	Load a QR code or a file with a 2FA key
+Загрузить из файла	Load from file
+Загрузить коды из файла или картинки	Load codes from a file or image
+Загрузить новый сертификат из файла	Load a new certificate from a file
+Загрузить файл — определю сам (ключ, сертификат, токен, .env)	Load a file — I'll detect it (key, certificate, token, .env)
+Загрузить файлы — определю сам	Load files — I'll detect them
+Задайте имя сейфа или фразу-метку — по ней вы узнаёте свой Сейф.	Set a vault name or mark phrase — that's how you recognize your vault.
+Задайте имя сейфа или фразу-метку.	Set a vault name or mark phrase.
+Задать ПИН под принуждением	Set a duress PIN
+Задать ПИН под принуждением…	Set a duress PIN…
+закрытый	private
+Закрытый ключ	Private key
+Закрытый ключ 	Private key 
+Закрытый ключ загружен	Private key loaded
+Закрыть	Close
+Закрыть сейф	Close vault
+Заменить	Replace
+Заменить ключи?	Replace keys?
+Заметка	Note
+Заметка (не распознано — сохранён весь текст)	Note (not recognized — the whole text is saved)
+Заметки	Notes
+заметки: 	notes: 
+Записать его заново из этого сейфа? Старый файл не удаляется — он останется рядом с припиской «повреждён».\n	Write it again from this vault? The old file is not deleted — it stays next to it marked «damaged».\n
+Записать заново	Write again
+Записать сейф с телефона в этот файл	Write the vault from the phone to this file
+записей	entries
+Записей: 	Entries: 
+записи	entries
+Записи в подставной сейф добавите сами: войдите этим ПИНом и любым паролем, затем заполните его как обычный Сейф.	Add entries to the decoy vault yourself: sign in with this PIN and any password, then fill it like a normal vault.
+Записи в подставной сейф добавите сами: войдите этим ПИНом и любым паролем, затем заполните его как обычный сейф.	Add entries to the decoy vault yourself: sign in with this PIN and any password, then fill it like a normal vault.
+Записываю сейф на флешку заново…\nНе вынимайте её до конца.	Writing the vault to the USB drive again…\nDon't remove it until it's done.
+запись	entry
+запись вернётся на флешку и ПК.	the entry will come back to the USB drive and the PC.
+Запись возвращена	Entry restored
+Запись добавлена	Entry added
+Запись полежит в корзине 	The entry will stay in the recycle bin for 
+Запись удалена	Entry deleted
+Запомните мастер-пароль. Восстановить его невозможно — без него сейф не откроет никто, даже вы.	Remember the master password. It can't be recovered — without it nobody can open the vault, not even you.
+Зарегистрирован на	Registered to
+Защита входа — ПИН и метка	Sign-in protection — PIN and mark
+Защита от скриншотов	Screenshot protection
+Защита от скриншотов включена	Screenshot protection is on
+Защита от скриншотов выключена	Screenshot protection is off
+Защита экрана включена всегда	Screen protection is always on
+Здесь очень много данных: 	There is a lot of data here: 
+Значение	Value
+и задайте ПИН заново: «Настройки» → «Настроить ПИН и метку».	and set the PIN again: «Settings» → «Set up PIN and mark».
+Играть	Play
+Из буфера	From clipboard
+Избранное	Favorites
+Издатель	Issuer
+Изменения сохранены	Changes saved
+Изменено	Changed
+изменено	changed
+Изменить	Edit
+Изменить запись	Edit entry
+Изменить: тип, поля, срок	Edit: type, fields, validity
+или 14+ символов из букв разного регистра, цифр и знаков.	or 14+ characters of mixed-case letters, digits and symbols.
+или добавьте ключ в поле «2FA — секретный ключ» любой записи.	or add a key to the «2FA — secret key» field of any entry.
+Импорт	Import
+Импорт архива .7z / .zip	Import a .7z / .zip archive
+Импорт архива: 	Archive import: 
+Импорт папки целиком	Import a whole folder
+Импорт: 	Import: 
+Импортировано записей: 	Entries imported: 
+Импортировать	Import
+Импортировать (	Import (
+Имя ключа (alias)	Key name (alias)
+Имя сейфа	Vault name
+Использовать	Use
+истекает	expires
+ИСТОРИЯ	HISTORY
+История	History
+истёк	expired
+истёк 	expired 
+Исходные файлы импорта 	Original import files 
+Ищу ключ…	Looking for the key…
+Ищу коды…	Looking for codes…
+Как вы различаете этот ящик: nova, рабочая, для покупок…	How you tell this mailbox apart: nova, work, shopping…
+Как это работает	How it works
+Какой код 2FA вставить в эту запись?	Which 2FA code should be inserted into this entry?
+Какой код вставить?	Which code to insert?
+Камера занята или недоступна (код 	The camera is busy or unavailable (code 
+Камера не найдена.	Camera not found.
+Камера не настроилась.	The camera couldn't be configured.
+Камера не настроилась: 	The camera couldn't be configured: 
+Камера не отдаёт кадры.	The camera is not providing frames.
+Камера не открылась: 	The camera didn't open: 
+Камера не работает	The camera isn't working
+Камера нужна только чтобы прочитать QR-код. Кадры не сохраняются и никуда не отправляются.	The camera is only needed to read the QR code. Frames are not saved or sent anywhere.
+Камера остановилась.	The camera stopped.
+Картинка	Image
+Картинка из буфера	Image from the clipboard
+Картинка или скриншот с QR-кодом, или текстовый файл со ссылкой otpauth:// или ключом — ключ впишется сам	An image or screenshot with a QR code, or a text file with an otpauth:// link or key — the key will be filled in automatically
+картинке	the image
+Ключ / сертификат	Key / certificate
+Ключ 2FA записан с ошибкой — исправьте его в «Изменить».	The 2FA key has an error — fix it in «Edit».
+Ключ 2FA из Aegis вставлен: 	2FA key from Aegis inserted: 
+Ключ 2FA найден	2FA key found
+Ключ 2FA не распознан. Исправьте его или очистите поле.	2FA key not recognized. Fix it or clear the field.
+Ключ 2FA с ошибкой — откройте и исправьте	2FA key has an error — open and fix it
+Ключ встанет в запись с тем же сервисом (и логином или почтой), если у неё ещё нет 2FA, — иначе будет новая запись «Аккаунт».	The key goes into the entry with the same service (and login or email) if it has no 2FA yet — otherwise a new «Account» entry is created.
+Ключ встанет в запись сейфа с тем же сервисом (и логином или почтой), если у неё ещё нет 2FA, — иначе будет новая запись «Аккаунт». 	The key goes into the vault entry with the same service (and login or email) if it has no 2FA yet — otherwise a new «Account» entry is created. 
+Ключ зашифрован — нужна парольная фраза.	The key is encrypted — a passphrase is required.
+Ключ из приложения-аутентификатора или ссылка otpauth://	Key from an authenticator app or an otpauth:// link
+Ключ не распознан — проверьте, что скопирован полностью (буквы A–Z и цифры 2–7).	Key not recognized — check that it was copied completely (letters A–Z and digits 2–7).
+Ключ не распознан — проверьте, что скопирован полностью.	Key not recognized — check that it was copied completely.
+Ключ сайт показывает при включении 2FA (обычно под QR-кодом). Можно вставить и ссылку otpauth://	The website shows the key when you enable 2FA (usually under the QR code). You can also paste an otpauth:// link
+Ключ сервисного аккаунта Google (JSON)	Google service account key (JSON)
+Ключа 2FA в файле нет, но найдены резервные коды: 	There is no 2FA key in the file, but backup codes were found: 
+Ключи	Keys
+Ключи и сертификаты	Keys and certificates
+ключи и токены: 	keys and tokens: 
+Ключи из файлов (можно оба сразу)	Keys from files (both at once is fine)
+Ключи, сертификаты, токены, QR, пароли из .txt, фото	Keys, certificates, tokens, QR, passwords from .txt, photos
+Код 2FA	2FA code
+Код 2FA скопирован	2FA code copied
+Код «	Code «
+Код подтверждения 2FA	2FA verification code
+Код с этими параметрами сейчас: 	Code with these parameters now: 
+Код скопирован	Code copied
+Кодов 2FA пока нет. Нажмите «+» и наведите камеру на QR-код, который сайт показывает при включении 2FA, 	No 2FA codes yet. Press «+» and point the camera at the QR code the website shows when you enable 2FA, 
+Коды 2FA	2FA codes
+Коды из файла	Codes from a file
+коды по счётчику (HOTP) не поддерживаются	counter-based codes (HOTP) are not supported
+Коды: текст или картинка|*.txt;*.csv;*.json;*.html;*.htm;*.md;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.webp|Все файлы|*.*	Codes: text or image|*.txt;*.csv;*.json;*.html;*.htm;*.md;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.webp|All files|*.*
+Комментарий	Comment
+Копии исходных файлов: 	Copies of original files: 
+Копий этого сейфа на подключённых устройствах нет.\n\n	There are no copies of this vault on the connected devices.\n\n
+Копир.	Copy
+Копировать	Copy
+Копировать код	Copy code
+Корзина	Recycle bin
+Корзина (	Recycle bin (
+Корзина пуста.	The recycle bin is empty.
+Корзина — удалённые записи (	Recycle bin — deleted entries (
+Кто и когда добавил, изменил или удалил запись — на этом ПК, на флешке или телефоне. Пароли в журнал не пишутся.	Who added, changed or deleted an entry and when — on this PC, on the USB drive or on the phone. Passwords are not written to the log.
+Лицензионный ключ	License key
+Личная метка задана	Personal mark is set
+Личное имя сейфа	Personal vault name
+лишнее после JSON	extra data after JSON
+Логин	Login
+логин	login
+Мастер-пароль	Master password
+Мастер-пароль должен быть не короче 12 символов.	The master password must be at least 12 characters long.
+Мастер-пароль изменён.\n\nКопия на флешке и телефоне откроется старым паролем, пока не синхронизируете: при синхронизации Сейф спросит пароль того сейфа.	Master password changed.\n\nThe copy on the USB drive and the phone will open with the old password until you sync: during sync the vault will ask for that vault's password.
+Мастер-пароль изменён.\n\nСтарые резервные копии открываются старым паролем — сделайте новую копию.	Master password changed.\n\nOld backups open with the old password — make a new backup.
+Мастер-пароль того сейфа:	Master password of that vault:
+Мастер-пароль — не меньше 12 символов	Master password — at least 12 characters
+Медиа	Media
+Медиафайлы	Media files
+Медиафайлы: 	Media files: 
+медиафайлы: 	media files: 
+Метка изменилась, поэтому ПИН под принуждением снят: подставной сейф показывал бы старую метку и выдал бы себя.\n\nЗадайте его заново в Настройках.	The mark has changed, so the duress PIN was removed: the decoy vault would show the old mark and give itself away.\n\nSet it again in Settings.
+На «	On «
+На какой создать файл синхронизации?	On which one should the sync file be created?
+На картинке нет QR-кода с кодами. Фото или скриншот кодов распознаёт Windows-версия; на телефоне скопируйте коды текстом и нажмите «Из буфера».	There is no QR code with codes in the image. The Windows version recognizes photos or screenshots of codes; on the phone, copy the codes as text and press «From clipboard».
+На флешке 	The USB drive 
+Наведите камеру на QR-код 2FA — он прочитается сам.\nДержите телефон ровно, напротив экрана.	Point the camera at the 2FA QR code — it will be read automatically.\nHold the phone steady, facing the screen.
+Надёжность: отличный	Strength: excellent
+Надёжность: слабый	Strength: weak
+Надёжность: средний	Strength: fair
+Надёжность: хороший	Strength: good
+Нажмите, чтобы включить: окна сейфа станут чёрными на скриншотах, записи и демонстрации экрана	Click to turn on: vault windows will turn black in screenshots, recordings and screen sharing
+Нажмите, чтобы выключить	Click to turn off
+Назад	Back
+Название	Name
+Название *	Name *
+Название поля	Field name
+Название сервиса	Service name
+Найден QR-код	QR code found
+Найдено 	Found 
+Найдено замечаний: 	Issues found: 
+Найдено несколько сейфов	Several vaults found
+Найти сейф на устройстве	Find the vault on a device
+напомнить за	remind
+Например: Steam, Kaspi, Wildberries	For example: Steam, Kaspi, Wildberries
+Например: Tuta Mail, GMX, Zoho	For example: Tuta Mail, GMX, Zoho
+Например: «PIN-код», «Кодовое слово», «Номер договора». Отметьте «Скрыто» для секретных.	For example: «PIN code», «Code word», «Contract number». Tick «Hidden» for secret ones.
+Например: Белый рассвет над городом	For example: White dawn over the city
+Например: Ключ Android WhiteDawn	For example: WhiteDawn Android key
+Например: Рассвет	For example: Dawn
+Например: улица детства	For example: childhood street
+Настоящий сертификат продлевает тот, кто его выдал: удостоверяющий центр, банк (ЭЦП), Let's Encrypt, Google Play. 	A real certificate is renewed by whoever issued it: the certificate authority, a bank (EDS), Let's Encrypt, Google Play. 
+Настроить ПИН	Set up PIN
+Настроить ПИН и метку	Set up PIN and mark
+Настройки	Settings
+Настройки 	Settings 
+Настройки .env: 	.env settings: 
+Настройки не открылись	Settings didn't open
+не выбрано	not selected
+Не импортирован: 	Not imported: 
+не найден	not found
+Не сейчас	Not now
+Не сохранено: 	Not saved: 
+Не удалось воспроизвести: нет кодека. Нажмите «Открыть в Windows».	Could not play: no codec. Press «Open in Windows».
+Не удалось записать: 	Could not write: 
+Не удалось открыть метку.	Could not open the mark.
+Не удалось открыть файл.	Could not open the file.
+Не удалось открыть: 	Could not open: 
+Не удалось переместить файл: 	Could not move the file: 
+Не удалось прочитать (нужен пароль?) — файл сохранён.	Could not read (password required?) — the file has been saved.
+Не удалось прочитать папку: 	Could not read the folder: 
+Не удалось прочитать сертификат: 	Could not read the certificate: 
+Не удалось распознать файл.	Could not recognize the file.
+Не удалось сменить пароль: 	Could not change the password: 
+Не удалось создать сейф:\n	Could not create the vault:\n
+Не удалось создать файл на устройстве.	Could not create the file on the device.
+Не удалось создать файл: 	Could not create the file: 
+Не удалось сохранить копию:\n	Could not save the copy:\n
+Не удалось сохранить сейф.	Could not save the vault.
+Не удалось сохранить сейф:\n	Could not save the vault:\n
+Не удалось узнать размер файла.	Could not determine the file size.
+Неверный	Wrong
+Неверный мастер-пароль.	Wrong master password.
+Неверный пароль	Wrong password
+Неверный пароль Aegis.	Wrong Aegis password.
+Неверный пароль Aegis. Попробуйте ещё раз.	Wrong Aegis password. Try again.
+Неверный пароль архива.	Wrong archive password.
+Неверный пароль другого сейфа.	Wrong password for the other vault.
+Неверный пароль того сейфа.	Wrong password for that vault.
+Неверный пароль.	Wrong password.
+Неверный пароль. Попробуйте ещё раз.	Wrong password. Try again.
+Неверный пароль. Следующая попытка через 	Wrong password. Next attempt in 
+Неверный ПИН	Wrong PIN
+Неверный ПИН.	Wrong PIN.
+Недоступно в подставном сейфе.	Not available in the decoy vault.
+Неизвестная версия данных сейфа.	Unknown vault data version.
+Неизвестная версия метки.	Unknown mark version.
+неизвестное значение	unknown value
+Нельзя менять ПИН в подставном сейфе.	The PIN can't be changed in the decoy vault.
+нет	none
+нет :	missing :
+нет ]	missing ]
+нет }	missing }
+Нет доступа к камере.	No camera access.
+нет строки	no line
+Неудачных попыток ПИНа перед входом: 	Failed PIN attempts before sign-in: 
+Неудачных попыток ПИНа перед этим входом: 	Failed PIN attempts before this sign-in: 
+Нечего переносить	Nothing to transfer
+никогда	never
+Ничего не найдено.	Nothing found.
+Ничего подходящего не найдено.	Nothing suitable found.
+Новая дата должна быть в будущем.	The new date must be in the future.
+Новая запись	New entry
+Новые пароли не совпадают.	The new passwords don't match.
+Новый код каждые, секунд	New code every, seconds
+Новый мастер-пароль	New master password
+Новый пароль совпадает с текущим.	The new password is the same as the current one.
+Новый срок — до	New validity — until
+Новый — не меньше 12 символов, без повторов, 1234 и qwerty	New — at least 12 characters, no repeats, 1234 or qwerty
+новых 	new 
+Нужен доступ к камере	Camera access needed
+О чём эта заметка	What this note is about
+обновлено 	updated 
+Обычно менять не нужно: почти все сайты используют SHA1, 6 цифр и 30 секунд. Меняйте, только если сайт указал другое.	Usually there's no need to change these: almost all websites use SHA1, 6 digits and 30 seconds. Change them only if the website says otherwise.
+Обычно менять не нужно: почти все сайты используют SHA1, 6 цифр, 30 секунд. Меняйте, только если сайт указал другое.	Usually there's no need to change these: almost all websites use SHA1, 6 digits, 30 seconds. Change them only if the website says otherwise.
+Окна сейфа на скриншотах, записи экрана и в демонстрации (Zoom, Discord, Telegram) видны чёрными.	Vault windows appear black in screenshots, screen recordings and screen sharing (Zoom, Discord, Telegram).
+Окно входа скрыто от записи экрана всегда, независимо от этой настройки.	The sign-in window is always hidden from screen recording, regardless of this setting.
+Он появится в разделе «Почта» и в быстром выборе при добавлении ящика.	It will appear in the «Email» section and in the quick picker when adding a mailbox.
+Опасно	Danger zone
+Описание	Description
+Оригиналы файлов, из которых сделан импорт. На случай, если что-то разобралось неточно.	Original files the import was made from. In case something was parsed inaccurately.
+Оставить	Keep
+Оставить старые	Keep the old ones
+осталось 	left: 
+Открываю экспорт Aegis…	Opening the Aegis export…
+открытый	public
+Открытый и закрытый ключ, ЭЦП, API-ключ	Public and private key, EDS, API key
+Открытый ключ	Public key
+Открытый ключ 	Public key 
+Открытый ключ (ssh-…)	Public key (ssh-…)
+Открытый ключ / сертификат	Public key / certificate
+Открытый ключ загружен	Public key loaded
+Открыть	Open
+Открыть в Windows	Open in Windows
+открыть его можно только мастер-паролем. Телефон и другой ПК найдут его сами.	it can only be opened with the master password. The phone and another PC will find it automatically.
+Открыть и сохранить на телефоне	Open and save on the phone
+Открыть настройки приложения	Open app settings
+Открыть сейф	Open vault
+Отмена	Cancel
+Отпечаток	Fingerprint
+Отпечаток (SHA-256)	Fingerprint (SHA-256)
+Отпечаток программы	Program fingerprint
+Отпечаток программы: 	Program fingerprint: 
+Отпечаток сертификата (SHA-256)	Certificate fingerprint (SHA-256)
+Очищать буфер обмена через	Clear the clipboard after
+Ошибка	Error
+Папка для импорта: я разберу все подпапки и файлы	Folder to import: I'll go through all subfolders and files
+Папка: 	Folder: 
+Параметры	Parameters
+Параметры 2FA	2FA parameters
+Параметры 2FA: алгоритм, цифры, период	2FA parameters: algorithm, digits, period
+параметры не поддерживаются (	parameters are not supported (
+Пароли не совпадают	Passwords don't match
+Пароли не совпадают.	Passwords don't match.
+Пароль	Password
+Пароль Aegis	Aegis password
+Пароль PFX / ключа	PFX / key password
+Пароль архива	Archive password
+Пароль верный, но данные сейфа изменены или повреждены.	The password is correct, but the vault data has been changed or damaged.
+Пароль верный, но данные сейфа изменены или повреждены. Откройте резервную копию.	The password is correct, but the vault data has been changed or damaged. Open a backup.
+Пароль для 	Password for 
+Пароль ключа (если другой)	Key password (if different)
+Пароль ключа / хранилища	Key / keystore password
+Пароль не менялся больше года	Password not changed for over a year
+Пароль от 	Password for 
+Пароль повторяется	Password reused
+Пароль повторяется в 	Password is reused in 
+Пароль подошёл, но данные экспорта Aegis повреждены.	The password is correct, but the Aegis export data is damaged.
+Пароль слишком простой: повторы, последовательности (1234, qwerty, йцукен), годы и популярные слова 	The password is too simple: repeats, sequences (1234, qwerty), years and popular words 
+Пароль того сейфа слабый — новому сейфу нужен другой.\n\n	The password of that vault is weak — the new vault needs a different one.\n\n
+Пароль хранилища	Keystore password
+Пароль ЭЦП	EDS password
+Парольная фраза	Passphrase
+Пауза	Pause
+Первый слой: ПИН	First layer: PIN
+Первый слой: ПИН открывает вашу личную метку (имя, фразу, узор) до мастер-пароля. По метке вы сразу видите, что перед вами ваш настоящий сейф, а не подделка.	First layer: the PIN opens your personal mark (a name, phrase, pattern) before the master password. The mark shows you right away that this is your real vault and not a fake.
+Первый слой: ПИН открывает вашу личную метку (имя, фразу, узор) до мастер-пароля. По метке вы сразу видите, что перед вами ваш сейф, а не подделка.	First layer: the PIN opens your personal mark (a name, phrase, pattern) before the master password. The mark shows you right away that this is your vault and not a fake.
+Перейти на сайт	Go to website
+Перенесено записей: 	Entries transferred: 
+Перенесено кодов 2FA: 	2FA codes transferred: 
+Перенести	Transfer
+Перенести (	Transfer (
+Перенести 2FA из Aegis (.json)	Import 2FA from Aegis (.json)
+Перенести записи из другого сейфа (.exe / .wds)	Import entries from another vault (.exe / .wds)
+Перенести из другого сейфа	Import from another vault
+Перенести коды 2FA из Aegis (файл экспорта .json)	Import 2FA codes from Aegis (.json export file)
+Перенос 2FA из Aegis	Import 2FA from Aegis
+Перепишите отпечаток один раз и иногда сверяйте: если он изменился, а вы программу не обновляли — не вводите пароль.	Write down the fingerprint once and check it now and then: if it changed and you didn't update the program, don't enter the password.
+ПИН	PIN
+ПИН включён	PIN is on
+ПИН должен быть не меньше 6 цифр.	The PIN must be at least 6 digits.
+ПИН и метка с ПК перенесены на телефон	PIN and mark moved from the PC to the phone
+ПИН и метка с ПК перенесены на телефон.\n\nСо следующего входа телефон спросит тот же ПИН, что и компьютер, а потом мастер-пароль.	PIN and mark moved from the PC to the phone.\n\nFrom the next sign-in the phone will ask for the same PIN as the computer, then the master password.
+ПИН на этом сейфе был включён, но из файла он пропал — первый слой кто-то вырезал.\n\n	A PIN was enabled on this vault, but it has disappeared from the file — someone cut out the first layer.\n\n
+ПИН на этом телефоне был включён, но из сейфа он пропал — первый слой кто-то вырезал.\n\n	A PIN was enabled on this phone, but it has disappeared from the vault — someone cut out the first layer.\n\n
+ПИН не совпадает	PINs don't match
+ПИН не совпадает.	PINs don't match.
+ПИН открывает вашу личную метку до мастер-пароля. По метке вы сразу видите, что перед вами ваш настоящий сейф, а не подделка. Данные по-прежнему под мастер-паролем.	The PIN opens your personal mark before the master password. The mark shows you right away that this is your real vault and not a fake. The data is still protected by the master password.
+ПИН открывает вашу личную метку до мастер-пароля. По метке вы сразу видите, что перед вами ваш сейф, а не подделка. Данные по-прежнему под мастер-паролем.	The PIN opens your personal mark before the master password. The mark shows you right away that this is your vault and not a fake. The data is still protected by the master password.
+ПИН открывает только метку — сами записи держит мастер-пароль. Главный знак подлинности — ваша метка, а не надпись.	The PIN only opens the mark — the entries themselves are protected by the master password. The main sign of authenticity is your mark, not the label.
+ПИН открывает только метку. Он не защищает сами записи — их по-прежнему держит мастер-пароль. ПИН из 6 цифр с чужой копии файла можно подобрать, поэтому главный знак подлинности — ваша метка, а не надпись.	The PIN only opens the mark. It does not protect the entries themselves — they are still protected by the master password. A 6-digit PIN can be brute-forced on someone else's copy of the file, so the main sign of authenticity is your mark, not the label.
+ПИН под принуждением	Duress PIN
+ПИН сохранён	PIN saved
+ПИН убран	PIN removed
+ПИН — не меньше 6 цифр	PIN — at least 6 digits
+ПИН — только цифры, не меньше 6.	The PIN must be digits only, at least 6.
+ПК 	PC 
+по каждой записи остаётся более свежая правка, удалённое удаляется и там. Файл зашифрован и подписан — без мастер-пароля его не прочитать и не подменить.	for each entry the newer edit wins, deleted items are deleted there too. The file is encrypted and signed — without the master password it can't be read or replaced.
+По размеру окна	Fit to window
+повреждён, записать заново не вышло: 	damaged, rewriting failed: 
+Повторите	Repeat
+Повторите мастер-пароль	Repeat the master password
+Повторите новый	Repeat the new one
+Повторите ПИН	Repeat PIN
+подбираются первыми — при краже файла такой пароль найдут быстро.	are guessed first — if the file is stolen, such a password will be found quickly.
+Подключите флешку с сейфом (через OTG-переходник) и выберите её — сейф найдётся сам. 	Connect the USB drive with the vault (via an OTG adapter) and select it — the vault will be found automatically. 
+Подставной ПИН должен отличаться от обычного.	The decoy PIN must differ from the normal one.
+Подставной ПИН задан	Decoy PIN set
+Подставной ПИН задан. Чтобы наполнить подставной сейф — войдите этим ПИНом и любым паролем.	Decoy PIN set. To fill the decoy vault, sign in with this PIN and any password.
+Подставной ПИН убран	Decoy PIN removed
+Подставной ПИН — не меньше 6 цифр	Decoy PIN — at least 6 digits
+Подтвердите ПИН	Confirm PIN
+Подтвердить	Confirm
+Подтверждение	Confirmation
+Позже	Later
+Поиск	Search
+Поиск: название, логин, почта, сайт…	Search: name, login, email, website…
+Пока записей нет.	No records yet.
+Пока пусто. Записи появятся после первых изменений.	Empty for now. Records will appear after the first changes.
+Показ.	Show
+Показаны последние 	Showing the last 
+Показать	Show
+Показать / скрыть	Show / hide
+Поле	Field
+Получили новый файл — загрузите его кнопкой выше, даты обновятся сами. Если срок продлён без нового файла 	Got a new file — load it with the button above, the dates will update automatically. If the validity was extended without a new file 
+Понятно	OK
+Последняя: 	Last: 
+постоянный	permanent
+Постоянный — без срока действия	Permanent — no expiry
+Постоянный — бессрочно	Permanent — no expiry
+Похоже, здесь или на том устройстве, где правили, неверные дата и время. Тогда синхронизация может принять старую правку 	Looks like the date and time are wrong here or on the device where the edits were made. Then sync may take an old edit 
+Почта	Email
+Почта 	Email 
+Почта · 	Email · 
+Почта без 2FA — включите двухфакторную защиту	Email without 2FA — turn on two-factor protection
+почта: 	email: 
+Почтовые сервисы	Mail services
+Почтовый сервис	Mail service
+Права / доступ	Permissions / access
+Правки, которых нет ни здесь, ни на телефоне, были только в нём — их уже не прочитать.	Edits that exist neither here nor on the phone were only in it — they can no longer be read.
+ПРЕЖНИЕ ПАРОЛИ	PREVIOUS PASSWORDS
+При входе в сейф это происходит само, если флешка подключена.	When you sign in to the vault this happens automatically if the USB drive is connected.
+при следующей синхронизации запись вернётся и на флешку и телефон.	on the next sync the entry will come back to the USB drive and the phone too.
+Проверка записанного сейфа не прошла.	Verification of the written vault failed.
+Проверка записанного файла не прошла — диск или флешка повреждены?	Verification of the written file failed — is the disk or USB drive damaged?
+Проверка записанного файла не прошла — флешка повреждена или вынута?	Verification of the written file failed — is the USB drive damaged or removed?
+Проверка паролей	Password check
+Проверка целостности	Integrity check
+Проверьте, что распознано. Если что-то не так — «Изменить»: можно сменить тип и поправить любые поля до импорта.	Check what was recognized. If something is wrong, use «Edit»: you can change the type and fix any fields before importing.
+Проверяю пароль — несколько секунд…	Checking the password — a few seconds…
+Проверяю — несколько секунд…	Checking — a few seconds…
+Проверяю…	Checking…
+Программа (*.exe)|*.exe	Program (*.exe)|*.exe
+Программа / продукт	Program / product
+Программа не изменялась	The program has not been changed
+Программа отличается от подтверждённой. Не обновляли её — не вводите пароль. Обновляли — введите пароль и подтвердите «Да, я обновил»	The program differs from the confirmed one. If you didn't update it, don't enter the password. If you did, enter the password and confirm «Yes, I updated»
+Программа совпадает с подтверждённой	The program matches the confirmed one
+Продлить	Extend
+Продлить срок	Extend validity
+продлён до 	extended until 
+Пропущен: 	Skipped: 
+Прошлый вход: 	Previous sign-in: 
+Пусто — нажмите «глаз», чтобы вписать	Empty — click the «eye» to fill in
+Пусто — нажмите «Изменить».	Empty — press «Edit».
+Разберу все подпапки и файлы, покажу список	I'll go through all subfolders and files and show a list
+Разбираю 	Processing 
+Разбираю…	Processing…
+Разрешить камеру	Allow camera
+Распаковываю 	Unpacking 
+Распакую с вашим паролем, разберу, временные файлы удалю	I'll unpack it with your password, parse it and delete the temporary files
+распознано 	recognized 
+Распознано: 	Recognized: 
+Резервная копия	Backup
+Резервная копия готова:\n	Backup ready:\n
+Резервная копия сейфа	Vault backup
+Резервная копия: 	Backup: 
+Резервная почта	Recovery email
+Резервной копии ещё нет	No backup yet
+резервные коды	backup codes
+Резервные коды 2FA	2FA backup codes
+Резервные коды вписаны: 	Backup codes added: 
+с	from
+С каким синхронизировать?	Which one to sync with?
+Сайт / ссылка	Website / link
+Сайт, игра, магазин, сервис	Website, game, shop, service
+Свои поля	Custom fields
+Своих сервисов пока нет. Готовые: Gmail, Proton, Tuta, Outlook, Яндекс, Mail.ru, iCloud.	No custom services yet. Built-in: Gmail, Proton, Tuta, Outlook, Yandex, Mail.ru, iCloud.
+Свой сервис	Custom service
+Сгенерировать пароль	Generate password
+сделан постоянным	made permanent
+Сделать постоянным (без срока)	Make permanent (no expiry)
+Сегодня	Today
+Сейф	Vault
+Сейф WhiteDawn (*.exe)|*.exe	WhiteDawn vault (*.exe)|*.exe
+Сейф WhiteDawn (*.exe;*.wds)|*.exe;*.wds	WhiteDawn vault (*.exe;*.wds)|*.exe;*.wds
+Сейф WhiteDawn (*.wdsync;*.exe)|*.wdsync;*.exe	WhiteDawn vault (*.wdsync;*.exe)|*.wdsync;*.exe
+Сейф на телефоне повреждён.	The vault on the phone is damaged.
+Сейф на флешке или другом ПК: изменения объединяются в обе стороны. Если запись правили в двух местах — остаётся более свежая правка, 	A vault on a USB drive or another PC: changes are merged both ways. If an entry was edited in two places, the newer edit wins, 
+Сейф пока пуст	The vault is empty for now
+Сейф пока пуст — нажмите «+».	The vault is empty for now — press «+».
+Сейф с телефона записан в этот файл.	The vault from the phone has been written to this file.
+Сейф слишком большой.	The vault is too large.
+Сейф создан другой версией программы.	The vault was created by a different version of the program.
+Сейфа на устройстве нет	No vault on the device
+Сейфы уже одинаковые — менять нечего.	The vaults are already identical — nothing to change.
+Сейфы уже одинаковые — менять нечего.\n	The vaults are already identical — nothing to change.\n
+Сейчас окна сейфа видны на скриншотах, записи и демонстрации экрана. Включите, если не делитесь экраном с поддержкой.	Vault windows are currently visible in screenshots, recordings and screen sharing. Turn this on unless you share your screen with support.
+Сейчас: до 	Now: until 
+Секретное слово	Secret word
+Секретное слово (если забудете ПИН)	Secret word (if you forget the PIN)
+Секретное слово должно быть не короче 4 символов. Оно нужно, чтобы войти, если забудете ПИН.	The secret word must be at least 4 characters long. You need it to sign in if you forget the PIN.
+Секретное слово не должно совпадать с ПИНом.	The secret word must not match the PIN.
+Секретное слово неверное.	The secret word is wrong.
+Секретное слово — не короче 4 символов (нужно, если забудете ПИН).	Secret word — at least 4 characters (needed if you forget the PIN).
+Секретный текст	Secret text
+Сервер (user@host)	Server (user@host)
+Сервис / ссылка	Service / link
+Сервис «	Service «
+Сертификат 	Certificate 
+Сертификат (PEM)	Certificate (PEM)
+Сертификат / ключ 	Certificate / key 
+Сертификат из файла	Certificate from a file
+Сертификат прочитан.\n\nВладелец: 	Certificate read.\n\nOwner: 
+Сертификаты и хранилища|*.cer;*.crt;*.pem;*.der;*.pfx;*.p12;*.jks;*.keystore|Все файлы|*.*	Certificates and keystores|*.cer;*.crt;*.pem;*.der;*.pfx;*.p12;*.jks;*.keystore|All files|*.*
+Сеть Wi-Fi, защита: 	Wi-Fi network, security: 
+Символы	Characters
+Символы !@#$	Symbols !@#$
+Синхронизации	Syncs
+Синхронизаций ещё не было.	No synchronizations yet.
+Синхронизация	Synchronization
+синхронизация	sync
+Синхронизация всех устройств\n\n	Syncing all devices\n\n
+Синхронизация готова.\n\nЗдесь: 	Sync complete.\n\nHere: 
+Синхронизация не выполнена:\n	Sync failed:\n
+Синхронизация не выполнена:\nУстройство недоступно. Подключите флешку и повторите.	Sync failed:\nThe device is unavailable. Connect the USB drive and try again.
+Синхронизация не выполнена: 	Sync failed: 
+Синхронизация с 	Sync with 
+Синхронизация с флешкой	Sync with USB drive
+Синхронизировать	Sync
+Синхронизировать всё	Sync everything
+Синхронизировать всё: флешки и диски	Sync everything: USB drives and disks
+Синхронизировать всё: флешки и диски (телефон, другой ПК)	Sync everything: USB drives and disks (phone, another PC)
+Синхронизирую все устройства (	Syncing all devices (
+Синхронизирую с флешкой…\nБольшой сейф пишется на флешку не сразу. Не вынимайте её.	Syncing with the USB drive…\nA large vault takes a while to write to a USB drive. Don't remove it.
+Синхронизирую устройства…	Syncing devices…
+Синхронизирую…	Syncing…
+Сканировать QR	Scan QR
+Скопированный текст со страницы или скриншот (Win+Shift+S) — коды найдутся сами	Text copied from a page or a screenshot (Win+Shift+S) — the codes will be found automatically
+Скопировано	Copied
+Скопировано — сотрётся через 	Copied — will be cleared in 
+Скопируйте файл на флешку или другой компьютер — откроется с вашими данными. Рядом ничего не нужно: ни папок, ни установки.	Copy the file to a USB drive or another computer — it will open with your data. Nothing else is needed: no folders, no installation.
+скоро	soon
+Скриншот 	Screenshot 
+Скриншот QR-кода, файлы или текст с паролями	A QR code screenshot, files or text with passwords
+скриншот из буфера	screenshot from the clipboard
+Скриншоты и запись экрана запрещены, в списке недавних приложений содержимое скрыто.	Screenshots and screen recording are blocked; the content is hidden in the recent apps list.
+Скрыто	Hidden
+Скрыть	Hide
+Скрыть параметры	Hide parameters
+Слабый пароль	Weak password
+Слева — список. Здесь появятся логин, пароль, коды 2FA и файлы.	The list is on the left. Login, password, 2FA codes and files will appear here.
+Слишком много попыток.	Too many attempts.
+Слишком много попыток. Подождите 	Too many attempts. Wait 
+Слишком простой ПИН (одни и те же цифры или подряд). Выберите другой.	PIN is too simple (same digits or a sequence). Choose another one.
+Слишком простой ПИН (одни цифры или подряд).	PIN is too simple (same digits or a sequence).
+Сменить	Change
+Сменить мастер-пароль	Change master password
+Сменить ПИН	Change PIN
+Сменить ПИН и метку	Change PIN and mark
+Сначала введите ключ или отсканируйте QR-код.	First enter a key or scan a QR code.
+Сначала вставьте ключ 2FA или загрузите QR-код.	First paste a 2FA key or load a QR code.
+Снимите галочку, чтобы не переносить.	Uncheck to skip.
+Снять всё	Deselect all
+Создан файл 	Created file 
+Создано 	Created 
+Создать	Create
+Создать на «	Create on «
+Создать новый сейф	Create a new vault
+Создать сейф	Create vault
+Создать ярлык на рабочем столе	Create a desktop shortcut
+Сохранить	Save
+Сохранить на диск	Save to disk
+Сохранить файл из сейфа	Save file from the vault
+Сохраняю открытую запись в сейф…	Saving the open entry to the vault…
+Сохраняю резервную копию…\nБольшой сейф пишется не сразу, особенно на флешку. Не вынимайте её.	Saving a backup…\nA large vault takes a while to write, especially to a USB drive. Don't remove it.
+Сохраняю сейф…	Saving the vault…
+СРОК ДЕЙСТВИЯ	VALIDITY
+Срок действия	Validity
+Срок действия истёк	Expired
+Срок действия обновлён	Validity updated
+Срок действия:\n\n	Validity:\n\n
+Срок истекает	Expiring soon
+Срок истёк	Expired
+Срок истёк · 	Expired · 
+срок не указан	no expiry set
+Ссылка	Link
+Ссылка для входа	Sign-in link
+Ссылка из QR	Link from QR
+Ссылка на почту	Mail link
+Ссылка не открывается	The link can't be opened
+Старые пароли	Old passwords
+старый пароль сохраняется в истории. Удалённое удаляется и там.	the old password is kept in the history. Deleted items are deleted there too.
+Стоп	Stop
+строка не закрыта	unclosed string
+Строчные a–z	Lowercase a–z
+Текст	Text
+Текст заметки	Note text
+Текст из QR	Text from QR
+Текст из QR-кода	Text from QR code
+Текст из буфера	Text from the clipboard
+текст из буфера	text from the clipboard
+Текст на картинке не распознан. Возьмите скриншот покрупнее и почётче — или скопируйте коды текстом.	The text in the image was not recognized. Take a larger, sharper screenshot — or copy the codes as text.
+Текстовый файл с кодами (Google, GitHub…), скриншот или фото кодов, QR-код	Text file with codes (Google, GitHub…), a screenshot or photo of codes, a QR code
+Текущий мастер-пароль	Current master password
+Текущий пароль неверный.	The current password is wrong.
+Телефон	Phone
+Телефон 	Phone 
+Телефон для восстановления	Recovery phone
+Телефон находит сейф на флешке сам (WhiteDawn.wdsync или WhiteDawnSafe.exe) и обменивается изменениями в обе стороны: 	The phone finds the vault on the USB drive itself (WhiteDawn.wdsync or WhiteDawnSafe.exe) and exchanges changes both ways: 
+Телефон сохранит свою зашифрованную копию и будет синхронизироваться с флешкой в обе стороны.	The phone will keep its own encrypted copy and sync with the USB drive both ways.
+Тип	Type
+тип «	type «
+Тип ключа	Key type
+Токен	Token
+Токен 	Token 
+Токен / ключ API	API token / key
+Только «	Only «
+только что	just now
+Тот сейф сейчас открыт. Закройте его окно и повторите.	That vault is open right now. Close its window and try again.
+Убрать	Remove
+Убрать из избранного	Remove from favorites
+Убрать ПИН и личную метку? При следующих запусках ПИН спрашиваться не будет, вход сразу по мастер-паролю. Данные не пострадают.	Remove the PIN and personal mark? On next launches the PIN will not be asked, you'll sign in with the master password directly. Your data will not be affected.
+Убрать ПИН и метку	Remove PIN and mark
+Убрать ПИН под принуждением	Remove duress PIN
+Убрать ПИН под принуждением и его подставной сейф?	Remove the duress PIN and its decoy vault?
+Убрать файл	Remove file
+Удалено	Deleted
+удалено	deleted
+удалено 	deleted 
+Удалить	Delete
+Удалить «	Delete «
+Удалить запись	Delete entry
+Удалить поле	Delete field
+Удалить сейф с телефона?	Delete the vault from the phone?
+Удалить сейф с этого телефона	Delete the vault from this phone
+Удалить сервис (ящики останутся)	Delete service (mailboxes will stay)
+Удалённые записи — здесь, вручную или при синхронизации, 	Deleted entries — manually or during sync — stay here for 
+Удостоверяющий центр	Certificate authority
+уже есть в «	already in «
+уже есть в сейфе	already in the vault
+Узор	Pattern
+Устройства проверены — везде всё одинаково	Devices checked — everything is the same everywhere
+Устройства проверены — везде всё одинаково (	Devices checked — everything is the same everywhere (
+устройстве	the device
+Устройство	Device
+устройство	device
+Устройство для синхронизации: 	Sync device: 
+Устройство недоступно. Подключите флешку и повторите.	The device is unavailable. Connect the USB drive and try again.
+Файл	File
+Файл 	File 
+Файл «	File «
+Файл или картинка с резервными кодами	File or image with backup codes
+Файл ключа или сертификата (закрытый SSH-ключ — файл без расширения)	Key or certificate file (a private SSH key is a file without an extension)
+Файл ключа, сертификата или токена — определю сам	Key, certificate or token file — I'll detect it
+Файл на флешке и сейф на ПК не тронутся. Правки, которые ещё не синхронизированы, пропадут.	The file on the USB drive and the vault on the PC won't be touched. Edits that haven't been synced yet will be lost.
+Файл на флешке не открывается для записи.	The file on the USB drive can't be opened for writing.
+Файл на флешке не читается.	The file on the USB drive can't be read.
+Файл не выбран	No file selected
+Файл не открывается.	The file won't open.
+Файл не читается.	The file can't be read.
+Файл не читается: 	File can't be read: 
+Файл обрезан.	The file is truncated.
+файл повреждён (похоже, флешку вынули во время записи). Ваши данные целы здесь и на ПК. 	the file is damaged (looks like the USB drive was removed while writing). Your data is intact here and on the PC. 
+Файл программы изменился	The program file has changed
+Файл программы изменился с последнего входа.\n\nЕсли вы сами перенесли данные в новую версию WhiteDawn Vault — нажмите «Да, я обновил».\n\n	The program file has changed since the last sign-in.\n\nIf you moved the data to a new version of WhiteDawn Vault yourself, press «Yes, I updated».\n\n
+Файл сертификата	Certificate file
+Файл синхронизации создан: 	Sync file created: 
+Файл сохранён в открытом виде:\n	The file was saved unencrypted:\n
+Файл старого сейфа изменён или повреждён.	The old vault file has been changed or damaged.
+Файл старого сейфа повреждён.	The old vault file is damaged.
+Файл экспорта Aegis (Настройки Aegis → Импорт и экспорт → Экспорт)	Aegis export file (Aegis Settings → Import & export → Export)
+файле	the file
+файлов: 	files: 
+ФАЙЛЫ	FILES
+Файлы (	Files (
+Файлы «	The files «
+ФАЙЛЫ · 	FILES · 
+Файлы будут зашифрованы внутри сейфа. Оригиналы на диске остались — удалите их, если больше не нужны.	The files will be encrypted inside the vault. The originals are still on disk — delete them if you no longer need them.
+Файлы для сейфа — я сам определю, что это	Files for the vault — I'll figure out what they are
+Файлы: ключи, сертификаты, резервные коды	Files: keys, certificates, backup codes
+Флешка	USB drive
+Флешка не найдена.\n\nПодключите флешку и нажмите ещё раз. Другой ПК или папка — «Настройки» → «Выбрать файл вручную».	USB drive not found.\n\nConnect the USB drive and press again. Another PC or folder — «Settings» → «Choose a file manually».
+Флешка не подтвердила запись — не вынимайте её и повторите.	The USB drive did not confirm the write — don't remove it and try again.
+Флешки	USB drives
+Фото	Photo
+Фото, видео, аудио, документы	Photos, videos, audio, documents
+Фраза-метка (её знаете только вы)	Mark phrase (only you know it)
+Цифр в коде	Digits in the code
+Цифры 0–9	Digits 0–9
+Часы не сходятся	Clocks don't match
+Часы не сходятся: в сейфах есть правки на 	Clocks don't match: the vaults have edits 
+часы расходятся на 	clocks differ by 
+часы расходятся — синхронизируйте это устройство отдельно	clocks differ — sync this device separately
+Через сколько минут в фоне сейф закрывается и снова спрашивает пароль. Если телефон перезапустит приложение — тоже спросит.	After how many minutes in the background the vault closes and asks for the password again. If the phone restarts the app, it will ask too.
+Черновик 	Draft 
+Чистая копия программы	Clean copy of the program
+Чистая копия программы — без данных	Clean copy of the program — without data
+Читаю ключи…	Reading keys…
+Читаю коды с картинки…	Reading codes from the image…
+Экспорт Aegis (*.json)|*.json|Все файлы|*.*	Aegis export (*.json)|*.json|All files|*.*
+Экспорт Aegis зашифрован — нужен пароль Aegis.	The Aegis export is encrypted — the Aegis password is required.
+Экспорт Aegis не прочитан.	The Aegis export could not be read.
+Экспорт Aegis не прочитан: 	Aegis export could not be read: 
+Экспорт Google Authenticator	Google Authenticator export
+Экспорт Google Authenticator (сохранён как заметка)	Google Authenticator export (saved as a note)
+Экспорт зашифрован. Пароль хранилища Aegis (тот, которым вы открываете Aegis):	The export is encrypted. Aegis vault password (the one you use to open Aegis):
+Это двоичный файл — он добавлен в «Файлы» записи.	This is a binary file — it has been added to the entry's «Files».
+Это код по счётчику (HOTP) — поддерживаются только коды по времени (TOTP), как в Google Authenticator.	This is a counter-based code (HOTP) — only time-based codes (TOTP) are supported, like in Google Authenticator.
+Это не QR-код 2FA.	This is not a 2FA QR code.
+Это не QR-код 2FA. В нём:\n\n	This is not a 2FA QR code. It contains:\n\n
+Это не ключ, а «	This is not a key, it is «
+Это не копия этого сейфа. Мастер-пароль того сейфа:	This is not a copy of this vault. Master password of that vault:
+Это не текстовый файл ключа (OpenSSH, PEM, ssh-…).	This is not a text key file (OpenSSH, PEM, ssh-…).
+Это не файл экспорта Aegis (JSON не читается).	This is not an Aegis export file (JSON can't be read).
+Это не файл экспорта Aegis.	This is not an Aegis export file.
+Это не файл экспорта Aegis.\n\nВ Aegis: Настройки → Импорт и экспорт → Экспорт → формат Aegis (.json).	This is not an Aegis export file.\n\nIn Aegis: Settings → Import & export → Export → Aegis format (.json).
+Это не файл экспорта Aegis. В Aegis: Настройки → Импорт и экспорт → Экспорт → формат Aegis (.json).	This is not an Aegis export file. In Aegis: Settings → Import & export → Export → Aegis format (.json).
+Это перенос из Google Authenticator (несколько аккаунтов сразу) — он не поддерживается. Возьмите QR-код с сайта для каждого аккаунта отдельно.	This is a Google Authenticator transfer (several accounts at once) — it is not supported. Take the QR code from the website for each account separately.
+Это перенос из Google Authenticator (несколько аккаунтов сразу) — он не поддерживается. Отсканируйте QR-код с сайта для каждого аккаунта отдельно.	This is a Google Authenticator transfer (several accounts at once) — it is not supported. Scan the QR code from the website for each account separately.
+Это тот же самый файл сейфа.	This is the same vault file.
+Это экспорт Aegis, он зашифрован. Пароль хранилища Aegis (тот, которым вы открываете Aegis):	This is an Aegis export and it is encrypted. Aegis vault password (the one you use to open Aegis):
+Это этот же сейф. Выберите копию на флешке или другом диске.	This is the same vault. Choose the copy on the USB drive or another disk.
+Этот QR-код 2FA не поддерживается: нужны коды по времени (TOTP) — SHA1/SHA256/SHA512, 6–8 цифр, как в Google Authenticator.	This 2FA QR code is not supported: time-based codes (TOTP) are required — SHA1/SHA256/SHA512, 6–8 digits, like in Google Authenticator.
+Этот ПИН совпадает с ПИНом под принуждением. Выберите другой.	This PIN matches the duress PIN. Choose another one.
+Этот ПК — 	This PC — 
+Этот сейф уже открыт — посмотрите на панели задач.	This vault is already open — check the taskbar.
+Этот телефон — 	This phone — 
+Этот экспорт открывается только отпечатком пальца. В Aegis задайте пароль хранилища и экспортируйте снова.	This export can only be opened with a fingerprint. Set a vault password in Aegis and export again.
+ЭЦП (электронная подпись)	Digital signature (EDS)
+Язык интерфейса. Названия и содержимое ваших записей не переводятся.	Interface language. The names and contents of your entries are not translated.
+Яндекс Почта	Yandex Mail
+Ярлык на рабочем столе	Desktop shortcut
+Ярлык создан. Если переместите сейф — создайте ярлык заново.	Shortcut created. If you move the vault, create the shortcut again.
+— очистить	— clear
+•••••••••••• скрыто	•••••••••••• hidden
+•••••••••••• скрыто — нажмите «глаз», чтобы изменить	•••••••••••• hidden — click the «eye» to edit
+→ в «	→ into «
+→ новая запись «	→ new entry «
+★ Избранное	★ Favorites
+⚠ Программа отличается от доверенной версии!	⚠ The program differs from the trusted version!
+⚠ Сроки	⚠ Expiring
+✓ Код сейчас: 	✓ Current code: 
+✓ Пароли совпадают	✓ Passwords match
+✓ ПИН совпадает	✓ PINs match
+✓ Программа совпадает с доверенной версией.	✓ The program matches the trusted version.
+＋ Почтовый сервис	＋ Mail service
