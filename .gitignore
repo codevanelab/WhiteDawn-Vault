@@ -1,0 +1,28 @@
+# Never commit: the program with a vault inside, builds, signing keys
+*.exe
+*.apk
+*.wds
+*.wdsync
+*.old
+Release/
+*.jks
+*.keystore
+*.pass
+*.p12
+*.pfx
+*.pem
+*.key
+HANDOFF.md
+_backup*/
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
